@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Athenian Room website concept</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Concept site for Athenian Room, 807 W. Webster, Chicago. Greek-American cooking in Lincoln Park since 1972. Not the business's live site.">
+<meta name="theme-color" content="#15130f">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2315130f'/%3E%3Cpath d='M7 28V15a9 9 0 0 1 18 0v13h-4V15a5 5 0 0 0-10 0v13z' fill='%23e3b84f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Hanken+Grotesk:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<div class="concept-strip" role="note" aria-label="About this page">
+  <div class="wrap concept-strip__in">
+    <p>Concept by Jason Kemp. Not the business's live site. Nothing here books or charges.</p>
+    <button type="button" class="linkbtn" id="open-about" aria-haspopup="dialog">About this concept</button>
+  </div>
+</div>
+
+<header class="site-header">
+  <div class="wrap site-header__in">
+    <a class="sign" href="#/" aria-label="Athenian Room, home">
+      <span class="sign__name">Athenian Room</span>
+      <span class="sign__sub">Lincoln Park &middot; since 1972</span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <a href="#/menu" data-nav="menu">Menu</a>
+      <a href="#/order" data-nav="order">Carryout</a>
+      <a href="#/story" data-nav="story">Story</a>
+      <a href="#/visit" data-nav="visit">Visit</a>
+    </nav>
+    <div class="site-header__cta">
+      <a class="phone" href="tel:+17733485155">773-348-5155</a>
+      <a class="btn btn--gold" href="#/order">Start a ticket <span class="count" data-ticket-count hidden></span></a>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+
+  <!-- HOME -->
+  <section class="page" data-route="home" aria-labelledby="h-home">
+    <div class="hero">
+      <div class="wrap hero__in">
+        <div class="hero__copy">
+          <p class="status" data-open-status>807 W. Webster, Chicago</p>
+          <h1 id="h-home">Greek-American cooking on Webster since 1972.</h1>
+          <p class="lede">Family owned. Cash only. Call in your carryout, or build the ticket here first so the call is quick.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#/menu">Start a carryout ticket</a>
+            <a class="btn btn--ghost" href="tel:+17733485155">Call 773-348-5155</a>
+          </div>
+          <ul class="facts" aria-label="Good to know">
+            <li><span class="cash">Cash only</span> Credit cards are not accepted.</li>
+            <li>Seating ends 15 minutes before close.</li>
+          </ul>
+        </div>
+        <figure class="arch arch--hero">
+          <img src="img/chicken-kalamata.webp" width="826" height="1024" alt="Half a roasted chicken with oregano over Greek fries on a white plate" fetchpriority="high">
+          <figcaption>Chicken Kalamata Style, $16.50</figcaption>
+        </figure>
+      </div>
+    </div>
+
+    <div class="wrap section">
+      <div class="section__head">
+        <h2>Three plates from the menu</h2>
+        <a class="more" href="#/menu">See the full menu</a>
+      </div>
+      <ul class="plates">
+        <li class="plate">
+          <div class="arch arch--thumb"><img src="img/chicken-kalamata.webp" width="826" height="1024" loading="lazy" alt="Chicken Kalamata Style on a plate of Greek fries"></div>
+          <div class="plate__body">
+            <h3>Chicken Kalamata Style</h3>
+            <p>An Athenian Dinner. Comes with tossed salad, Greek fries, French bread and butter.</p>
+            <p class="plate__row"><span class="price">$16.50</span><button type="button" class="add" data-add="chicken-kalamata">Add to ticket</button></p>
+          </div>
+        </li>
+        <li class="plate">
+          <div class="arch arch--thumb"><img src="img/shish-kebob.webp" width="478" height="640" loading="lazy" alt="Two shish kebob skewers on pita with fries, tomato, onion and tzatziki"></div>
+          <div class="plate__body">
+            <h3>Chicken Breast Shish Kebob</h3>
+            <p>A Kalamata Dinner. Pork tenderloin shish kebob is $17.</p>
+            <p class="plate__row"><span class="price">$16</span><button type="button" class="add" data-add="chicken-kebob">Add to ticket</button></p>
+          </div>
+        </li>
+        <li class="plate">
+          <div class="arch arch--thumb"><img src="img/skirt-steak.webp" width="222" height="295" loading="lazy" alt="Skirt steak with Greek fries on a white plate"></div>
+          <div class="plate__body">
+            <h3>Skirt Steak Alexandros Style</h3>
+            <p>An Athenian Dinner. Cooked medium to medium well.</p>
+            <p class="plate__row"><span class="price">$31</span><button type="button" class="add" data-add="skirt-steak">Add to ticket</button></p>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <div class="band">
+      <div class="wrap section">
+        <h2>How carryout works here</h2>
+        <ol class="steps">
+          <li><strong>Build your ticket.</strong> Tap items on the menu. The ticket adds it up, including the 50 cent carryout charge on Athenian Dinners.</li>
+          <li><strong>Send it or call it in.</strong> Send the request, or call 773-348-5155 and read the ticket off your screen.</li>
+          <li><strong>Pick up and pay cash.</strong> The restaurant confirms your time. Bring cash to 807 W. Webster.</li>
+        </ol>
+        <p class="fineprint">This is a concept. Sending a ticket here saves it to a demo inbox in your browser. It does not reach the restaurant.</p>
+      </div>
+    </div>
+
+    <div class="wrap section visit-strip">
+      <div>
+        <h2>Hours</h2>
+        <table class="hours" data-hours aria-label="Hours of operation"></table>
+        <p class="fineprint">Seating ends 15 minutes before close.</p>
+      </div>
+      <div>
+        <h2>Find us</h2>
+        <address>807 W. Webster Ave<br>Chicago, IL 60614</address>
+        <p><a class="phone-lg" href="tel:+17733485155">773-348-5155</a></p>
+        <div class="actions">
+          <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Athenian+Room+807+W+Webster+Ave+Chicago+IL+60614" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn btn--ghost" href="#/visit">Visit details</a>
+        </div>
+      </div>
+      <figure class="arch arch--side">
+        <img src="img/storefront.webp" width="900" height="1150" loading="lazy" alt="The Athenian Room sign hanging over the sidewalk on Webster, with green patio umbrellas">
+      </figure>
+    </div>
+  </section>
+
+  <!-- MENU -->
+  <section class="page" data-route="menu" aria-labelledby="h-menu" hidden>
+    <div class="wrap page__head">
+      <h1 id="h-menu">Menu</h1>
+      <p class="lede">Tap Add to start a carryout ticket. Prices are from the restaurant's current site. Cash only.</p>
+    </div>
+    <nav class="chips" aria-label="Menu sections"><div class="wrap chips__in" data-chips></div></nav>
+    <div class="wrap menu-layout">
+      <div class="menu" data-menu></div>
+      <aside class="menu-aside" aria-label="Your ticket">
+        <div data-ticket="mini"></div>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ORDER -->
+  <section class="page" data-route="order" aria-labelledby="h-order" hidden>
+    <div class="wrap page__head">
+      <h1 id="h-order">Carryout ticket</h1>
+      <p class="lede">Check the ticket, tell us who is picking up, then send it or call it in.</p>
+    </div>
+    <div class="wrap order-layout">
+      <div data-ticket="full"></div>
+      <div class="order-side">
+        <form id="order-form" class="form" novalidate>
+          <h2>Pickup details</h2>
+          <div class="field">
+            <label for="order-name">Name for the order</label>
+            <input id="order-name" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="order-phone">Phone, so the restaurant can confirm</label>
+            <input id="order-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" required>
+          </div>
+          <div class="field">
+            <label for="order-time">Pickup time</label>
+            <select id="order-time" name="time"></select>
+            <p class="hint" data-time-hint></p>
+          </div>
+          <div class="field">
+            <label for="order-note">Note for the kitchen (optional)</label>
+            <textarea id="order-note" name="note" rows="2"></textarea>
+          </div>
+          <p class="form__err" id="order-err" role="alert"></p>
+          <div class="actions">
+            <button type="submit" class="btn btn--primary">Send ticket (demo)</button>
+            <a class="btn btn--ghost" href="tel:+17733485155">Call it in: 773-348-5155</a>
+          </div>
+          <p class="fineprint">What is wired: the ticket, the math and the demo inbox. What is not: nothing is sent to Athenian Room and no time is held. At launch the request would land by the restaurant's phone and staff would confirm it. Pay cash at pickup.</p>
+        </form>
+        <div class="sent" id="order-sent" hidden tabindex="-1">
+          <h2>Ticket saved to the demo inbox</h2>
+          <p>Nothing was sent to the restaurant. To order for real today, call <a href="tel:+17733485155">773-348-5155</a>.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#/admin">See it in the staff inbox</a>
+            <button type="button" class="btn btn--ghost" id="order-again">Start another ticket</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section class="page" data-route="story" aria-labelledby="h-story" hidden>
+    <div class="wrap page__head">
+      <h1 id="h-story">Since 1972</h1>
+      <p class="lede">A family owned restaurant serving Greek-American food in the heart of Lincoln Park.</p>
+    </div>
+    <div class="wrap story">
+      <figure class="arch arch--wide">
+        <img src="img/dining-room.webp" width="1200" height="796" loading="lazy" alt="The dining room: brick arches, white plaster walls, wood chairs and paper placemats on the tables">
+      </figure>
+      <div class="story__copy">
+        <p>Athenian Room has been at 807 W. Webster since 1972. The room is brick arches, wood chairs and paper placemats. The menu covers starters, salads, Athenian Dinners, Kalamata Dinners, Spartan Sandwiches and charburgers, with baklava for dessert.</p>
+        <p>The signature plate is Chicken Kalamata Style: half a chicken over Greek fries.</p>
+        <h2>What others have said</h2>
+        <ul class="press">
+          <li>
+            <blockquote>&ldquo;...one of the best bang for your buck meals in all of Chicago.&rdquo;</blockquote>
+            <p><a href="https://www.theinfatuation.com/chicago/reviews/athenian-room" target="_blank" rel="noopener">The Infatuation</a>, on the chicken kalamata dinner, November 2025</p>
+          </li>
+          <li>
+            <blockquote>&ldquo;The kalamata Greek chicken is the signature dish to try.&rdquo;</blockquote>
+            <p><a href="https://checkplease.wttw.com/restaurants/athenian-room" target="_blank" rel="noopener">WTTW Check, Please!</a>, which featured the restaurant in January 2014</p>
+          </li>
+        </ul>
+        <div class="actions">
+          <a class="btn btn--primary" href="#/menu">See the menu</a>
+          <a class="btn btn--ghost" href="#/visit">Hours and directions</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VISIT -->
+  <section class="page" data-route="visit" aria-labelledby="h-visit" hidden>
+    <div class="wrap page__head">
+      <h1 id="h-visit">Visit</h1>
+      <p class="status" data-open-status></p>
+    </div>
+    <div class="wrap visit">
+      <div class="visit__col">
+        <h2>Address</h2>
+        <address>Athenian Room<br>807 W. Webster Ave<br>Chicago, IL 60614</address>
+        <p class="fineprint">On Webster, just west of Halsted, between the Armitage and Fullerton CTA stations.</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination=Athenian+Room+807+W+Webster+Ave+Chicago+IL+60614" target="_blank" rel="noopener">Get directions</a>
+          <a class="btn btn--ghost" href="tel:+17733485155">Call 773-348-5155</a>
+        </div>
+        <h2>Paying</h2>
+        <p><span class="cash">Cash only</span> Credit cards are not accepted, for dine in or carryout.</p>
+      </div>
+      <div class="visit__col">
+        <h2>Hours</h2>
+        <table class="hours" data-hours aria-label="Hours of operation"></table>
+        <p class="fineprint">Seating ends 15 minutes before close.</p>
+      </div>
+      <form id="ask-form" class="form visit__col" novalidate>
+        <h2>Ask the restaurant</h2>
+        <div class="field">
+          <label for="ask-name">Your name</label>
+          <input id="ask-name" name="name" autocomplete="name" required>
+        </div>
+        <div class="field">
+          <label for="ask-contact">Phone or email</label>
+          <input id="ask-contact" name="contact" required>
+        </div>
+        <div class="field">
+          <label for="ask-msg">Your question</label>
+          <textarea id="ask-msg" name="msg" rows="3" required></textarea>
+        </div>
+        <p class="form__err" id="ask-err" role="alert"></p>
+        <button type="submit" class="btn btn--primary">Send question (demo)</button>
+        <p class="form__ok" id="ask-ok" role="status" hidden>Saved to the demo inbox. Nothing was sent to the restaurant. For a real answer today, call 773-348-5155.</p>
+        <p class="fineprint">Demo form. It saves to this browser only.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ADMIN (hidden staff inbox, demo) -->
+  <section class="page" data-route="admin" aria-labelledby="h-admin" hidden>
+    <div class="wrap page__head">
+      <h1 id="h-admin">Staff inbox</h1>
+      <p class="demo-flag">Demo inbox. Stored in this browser only. There is no login here; the live version would sit behind one.</p>
+    </div>
+    <div class="wrap admin">
+      <div class="admin__bar">
+        <p data-admin-count></p>
+        <button type="button" class="btn btn--ghost btn--sm" id="admin-clear">Clear the inbox</button>
+      </div>
+      <div data-admin-list></div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap site-footer__in">
+    <div>
+      <p class="site-footer__name">Athenian Room</p>
+      <p>807 W. Webster Ave, Chicago, IL 60614<br><a href="tel:+17733485155">773-348-5155</a> &middot; Cash only</p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="#/menu">Menu</a>
+      <a href="#/order">Carryout</a>
+      <a href="#/story">Story</a>
+      <a href="#/visit">Visit</a>
+    </nav>
+    <p class="site-footer__note">Concept by Jason Kemp. Not the business's live site. Nothing here books or charges. The real site is <a href="https://www.athenianroom.net/" target="_blank" rel="noopener">athenianroom.net</a>.</p>
+  </div>
+</footer>
+
+<nav class="actionbar" aria-label="Quick actions">
+  <a href="tel:+17733485155"><span class="actionbar__k">Call</span><span class="actionbar__v">773-348-5155</span></a>
+  <a href="#/order" class="actionbar__main"><span class="actionbar__k">Ticket</span><span class="actionbar__v" data-ticket-summary>Start an order</span></a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Athenian+Room+807+W+Webster+Ave+Chicago+IL+60614" target="_blank" rel="noopener"><span class="actionbar__k">Directions</span><span class="actionbar__v">807 W. Webster</span></a>
+</nav>
+
+<div class="toast" role="status" aria-live="polite" data-toast hidden></div>
+
+<dialog class="about" id="about" aria-labelledby="about-title">
+  <div class="about__head">
+    <h2 id="about-title">About this concept</h2>
+    <button type="button" class="linkbtn" id="close-about">Close</button>
+  </div>
+  <div class="tabs" role="tablist" aria-label="Concept notes">
+    <button type="button" role="tab" id="tab-today" aria-controls="panel-today" aria-selected="true">Today</button>
+    <button type="button" role="tab" id="tab-changed" aria-controls="panel-changed" aria-selected="false" tabindex="-1">What changed</button>
+    <button type="button" role="tab" id="tab-plan" aria-controls="panel-plan" aria-selected="false" tabindex="-1">Plan</button>
+    <button type="button" role="tab" id="tab-questions" aria-controls="panel-questions" aria-selected="false" tabindex="-1">Questions</button>
+  </div>
+
+  <div class="about__body">
+    <div role="tabpanel" id="panel-today" aria-labelledby="tab-today" tabindex="0">
+      <p>The restaurant does not need help being loved: 4.5 stars across 1,202 Google reviews on December 3, 2026. The current site at athenianroom.net has the right facts. It just makes a hungry person work to use them. This is what I saw on a phone that day.</p>
+      <div class="before">
+        <figure><img src="img/before-home-phone.webp" width="320" height="1377" loading="lazy" alt="Screenshot of the current home page on a phone: three photos, hours and the address"><figcaption>Home today</figcaption></figure>
+        <figure><img src="img/before-menu-phone.webp" width="390" height="843" loading="lazy" alt="Screenshot of the current menu page on a phone, with the Starters heading broken across two lines"><figcaption>Menu today</figcaption></figure>
+      </div>
+      <ul>
+        <li><strong>The home page has no phone number.</strong> It shows three photos, the hours and the address. Carryout is by phone, so the one thing a customer needs is a page away.</li>
+        <li><strong>Cash only is not on the home page.</strong> It appears on the menu and contact pages.</li>
+        <li><strong>The menu is about 12 phone screens of scrolling</strong> with no way to jump to a section, and the section headings break mid-word.</li>
+        <li><strong>The order lives in the customer's head.</strong> They read the menu, remember what everyone wants, then call.</li>
+        <li><strong>Google has little to go on.</strong> The home and menu pages have no search descriptions. A Lincoln Park guide written in October 2026 says the restaurant has no official website, and WTTW's page still lists old hours.</li>
+        <li><strong>Some copy dates from 2020.</strong> The menu footnote mentions &ldquo;the present circumstances&rdquo; and 48 years in business. It is 54 now.</li>
+      </ul>
+      <p>The site is built on Wix. Hours, address and phone on it match Google.</p>
+    </div>
+
+    <div role="tabpanel" id="panel-changed" aria-labelledby="tab-changed" tabindex="0" hidden>
+      <ul>
+        <li><strong>The carryout ticket.</strong> Customers tap items and the site keeps the order and the total, including the 50 cent carryout charge on Athenian Dinners. They send it or read it over the phone. The phone stays the way orders are confirmed.</li>
+        <li><strong>Phone, cash only and today's hours on the first screen</strong> of every page, with a call button fixed to the bottom on phones.</li>
+        <li><strong>A menu you can jump around.</strong> Section buttons stay on screen. Coffee and tea are marked dine in only, as the current menu says.</li>
+        <li><strong>Open or closed, worked out from your posted hours</strong> in Chicago time.</li>
+        <li><strong>A staff inbox</strong> at #/admin where tickets and questions land. Here it is a demo that lives in this browser.</li>
+        <li><strong>The look comes from the building:</strong> the black and gold sign, the brick arches, the green umbrellas, and a guest check for the ticket.</li>
+      </ul>
+      <p>Every price, hour and menu item here came from athenianroom.net. I fixed two typos and listed pita and tzatziki once instead of twice.</p>
+    </div>
+
+    <div role="tabpanel" id="panel-plan" aria-labelledby="tab-plan" tabindex="0" hidden>
+      <ol>
+        <li><strong>Fifteen minutes in person.</strong> You click through this on a phone and tell me what is wrong.</li>
+        <li><strong>Corrections and photos.</strong> You confirm prices and send or approve photos. I can shoot new ones.</li>
+        <li><strong>Wire the ticket.</strong> We pick where requests land (a tablet by the phone, a text, or a printer) and who confirms them. If you would rather keep it phone only, the ticket still works as a read-it-off list.</li>
+        <li><strong>Launch.</strong> Point athenianroom.net at the new site, put the staff inbox behind a login, and update the link on Google.</li>
+        <li><strong>Two weeks later.</strong> We count tickets against calls and adjust.</li>
+      </ol>
+      <p class="proposal"><strong>Jason's proposal, to adjust:</strong> one flat fee for the build and launch, paid when the site goes live, plus a small monthly amount to keep hours, prices and the menu current. If you would rather, part of the fee can be a house tab: dinners instead of dollars.</p>
+    </div>
+
+    <div role="tabpanel" id="panel-questions" aria-labelledby="tab-questions" tabindex="0" hidden>
+      <ul>
+        <li>Where should a ticket land: a tablet by the phone, a text to one number, or a printer?</li>
+        <li>During the dinner rush, do you want online tickets at all, or a cutoff time?</li>
+        <li>Are the prices on the current site still right?</li>
+        <li>Does the 50 cent carryout charge apply only to Athenian Dinners?</li>
+        <li>What does Orfana mean on the menu, in your words?</li>
+        <li>Is soup on now, and which soup?</li>
+        <li>Two guides mention drinks from Glascott's next door and sidewalk tables in summer. I left both off until you confirm. Should they be on the site?</li>
+        <li>Do you take large carryout orders with notice?</li>
+        <li>Are you on any delivery apps? I did not list any.</li>
+        <li>Whose story should the Story page tell, and what should it say?</li>
+      </ul>
+    </div>
+  </div>
+</dialog>
+
+<noscript><p class="noscript">This concept needs JavaScript for the menu and ticket. Athenian Room: 807 W. Webster Ave, Chicago. 773-348-5155. Cash only.</p></noscript>
+<script src="js/site.js"></script>
+</body>
+</html>
